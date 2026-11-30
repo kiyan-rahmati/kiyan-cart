@@ -1,25 +1,105 @@
-# Kiyan Rahmati — 3D Digital Card
+# Kiyan Card 💎
 
-Pure HTML / CSS / JS (no build step). Works on GitHub Pages as-is.
+**A Modern, Interactive & Responsive Digital Business Card**
 
-## Deploy
-Repo -> Settings -> Pages -> Deploy from branch `main` / root.
-Local test: `python -m http.server` then open http://localhost:8000
-(double-clicking index.html will not work - the card loads JSON through AJAX.)
+Kiyan Card is a personal digital business card designed to present professional information, social links, and contact details in a modern and interactive way.
 
-## Profiles
-- `/` -> Kiyan Rahmati (`data/kiyan.json`)
-- `/?p=name` -> `data/name.json` (copy `kiyan.json` to add a person)
+Built with pure HTML, CSS, and JavaScript, it offers a clean interface, smooth interactions, and bilingual support.
 
-## Edit
-Profile text, phone, links, tech chips, "also works with", projects -> `data/*.json`
-UI texts -> `lang/*.json` | Animated background -> `js/bg.js`
+## ✨ Features
 
-## Photo
-Put `assets/img/kiyan.jpg` (square, 600x600+). A placeholder shows until then.
-Empty link `"url":""` in `links` = icon hidden.
-# kiyan-cart
-# kiyan-cart
-# kiyan-cart
-# kiyan-cart
-# kiyan-cart
+- **Modern UI:** Clean and elegant user interface.
+- **Responsive Design:** Optimized for desktop, tablet, and mobile devices.
+- **3D Card Interaction:** Interactive 3D card effects.
+- **Bilingual Support:** Persian (FA) and English (EN).
+- **Dynamic Background:** Animated background effects.
+- **Contact Integration:** Quick access to contact information.
+- **Modular JavaScript:** Organized and maintainable code structure.
+- **Lightweight:** Built without heavy frontend frameworks.
+
+## 🛠️ Technologies
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+- JSON
+
+## 📁 Project Structure
+
+```text
+kiyan-cart/
+│
+├── assets/
+│   ├── img/
+│   └── svg/
+│
+├── css/
+│   ├── style.css
+│   └── responsive.css
+│
+├── data/
+│   └── kiyan.json
+│
+├── js/
+│   ├── bg.js
+│   ├── card3d.js
+│   ├── contact.js
+│   ├── lang.js
+│   └── ui.js
+│
+├── lang/
+│   ├── en.json
+│   └── fa.json
+│
+├── index.html
+└── README.md
+```
+
+## 🚀 Getting Started
+
+You can run this project locally in just a few steps.
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/kiyan-rahmati/kiyan-cart.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd kiyan-cart
+```
+
+3. Open `index.html` in your browser.
+
+Alternatively, you can use the **Live Server** extension in Visual Studio Code.
+
+## 🌍 Language Support
+
+Kiyan Card supports two languages:
+
+- 🇮🇷 Persian (Farsi)
+- 🇬🇧 English
+
+## 👨‍💻 Developer
+
+**Kiyan Rahmati**
+
+Computer Engineering Student | Software Developer | AI Enthusiast
+
+- GitHub: [@kiyan-rahmati](https://github.com/kiyan-rahmati)
+- Telegram: [@Xyzc0de1](https://t.me/Xyzc0de1)
+- Email: kiyan.rahmati.ss@gmail.com
+
+## 📌 Project Status
+
+**Version 1.0**
+
+This project is actively developed and may receive future improvements and new features.
+
+---
+
+<p align="center">
+  Designed & Developed with ❤️ by Kiyan Rahmati
+</p>
