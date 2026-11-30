@@ -1,0 +1,151 @@
+{
+  "photo": "assets/img/kiyan.jpg",
+  "phone": "+989025087361",
+  "site": "https://github.com/kiyan-rahmati",
+  "links": [
+    {
+      "key": "github",
+      "url": "https://github.com/kiyan-rahmati",
+      "title": "GitHub"
+    },
+    {
+      "key": "telegram",
+      "url": "https://t.me/Xyzc0de1",
+      "title": "Telegram"
+    },
+    {
+      "key": "email",
+      "url": "mailto:kiyan.rahmati.ss@gmail.com",
+      "title": "Email"
+    }
+  ],
+  "tech": [
+    {
+      "n": "HTML",
+      "c": "#e44d26"
+    },
+    {
+      "n": "CSS",
+      "c": "#2965f1"
+    },
+    {
+      "n": "JavaScript",
+      "c": "#f0c808"
+    },
+    {
+      "n": "PHP",
+      "c": "#777bb3"
+    },
+    {
+      "n": "Laravel",
+      "c": "#ff2d20"
+    },
+    {
+      "n": "SQL / MySQL",
+      "c": "#f29111"
+    },
+    {
+      "n": "AJAX",
+      "c": "#38bdf8"
+    },
+    {
+      "n": "Git",
+      "c": "#f05032"
+    },
+    {
+      "n": "C#",
+      "c": "#9b4f96"
+    },
+    {
+      "n": ".NET",
+      "c": "#512bd4"
+    }
+  ],
+  "also": [
+    "Linux",
+    "REST APIs",
+    "Backend Development",
+    "AI / ML"
+  ],
+  "projects": [
+    {
+      "name": "Naroon Coffee",
+      "url": "https://github.com/kiyan-rahmati/naroon_coffe",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JS",
+        "PHP",
+        "AJAX"
+      ],
+      "desc": {
+        "en": "Online store for a cafe in Rasht: 5 switchable themes, admin panel, PHP + AJAX backend.",
+        "fa": "فروشگاه آنلاین برای یک کافه در رشت؛ ۵ تم قابل تغییر، پنل ادمین و بک‌اند PHP و AJAX."
+      }
+    },
+    {
+      "name": "Firefox New Tab",
+      "url": "https://github.com/kiyan-rahmati/firefox_test",
+      "tags": [
+        "JS",
+        "Bootstrap",
+        "PHP"
+      ],
+      "desc": {
+        "en": "Custom new-tab experience with a playful UI, Bootstrap front end and a PHP verification flow.",
+        "fa": "صفحه‌ی تب جدید سفارشی با رابط شاد، فرانت‌اند Bootstrap و فرایند تأیید با PHP."
+      }
+    },
+    {
+      "name": "Nokia Snake",
+      "url": "https://github.com/kiyan-rahmati/snake_play_nokia_1",
+      "tags": [
+        "JS",
+        "Canvas",
+        "CSS"
+      ],
+      "desc": {
+        "en": "Classic Nokia-style Snake in the browser with 5 stages and polished graphics.",
+        "fa": "بازی مار نوکیا در مرورگر با ۵ مرحله و گرافیک بالا."
+      }
+    },
+    {
+      "name": "C# Learning",
+      "url": "https://github.com/kiyan-rahmati/CSharp-Learning",
+      "tags": [
+        "C#",
+        ".NET"
+      ],
+      "desc": {
+        "en": "Offline C# course in a repo: full lessons with explanations and runnable examples.",
+        "fa": "دوره‌ی آفلاین C# در قالب ریپو: درس‌های کامل با توضیح و مثال اجرایی."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "name": "Kiyan Rahmati",
+      "name1": "KIYAN",
+      "name2": "RAHMATI",
+      "role": "Computer Engineering Student • Web Developer",
+      "tag": "Code • Create • Evolve",
+      "status": "Open to collaboration",
+      "connect": "Let's connect!",
+      "about": "Computer Engineering student and web developer focused on building practical, responsive web applications. I work with HTML, CSS, JavaScript, PHP, Laravel and SQL, while expanding my skills in C#/.NET, backend development and AI.",
+      "vn": "Rahmati;Kiyan",
+      "spec": "Web development • Backend • Exploring AI/ML"
+    },
+    "fa": {
+      "name": "کیان رحمتی",
+      "name1": "کیان",
+      "name2": "رحمتی",
+      "role": "دانشجوی مهندسی کامپیوتر • توسعه‌دهنده وب",
+      "tag": "کدنویسی • خلاقیت • پیشرفت",
+      "status": "آماده همکاری و مشارکت",
+      "connect": "در ارتباط باشیم!",
+      "about": "دانشجوی مهندسی کامپیوتر و توسعه‌دهنده وب هستم و به ساخت اپلیکیشن‌های کاربردی و واکنش‌گرا علاقه دارم. با HTML، CSS، JavaScript، PHP، Laravel و SQL کار می‌کنم و در حال گسترش مهارت‌هایم در C#/.NET، توسعه بک‌اند و هوش مصنوعی هستم.",
+      "vn": "رحمتی;کیان",
+      "spec": "توسعه وب • بک‌اند • علاقه‌مند به هوش مصنوعی"
+    }
+  }
+}

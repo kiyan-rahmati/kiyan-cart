@@ -1,0 +1,17 @@
+{
+  "dir": "ltr",
+  "lang": "en",
+  "alsoT": "also-works-with",
+  "scan": "Scan to view my GitHub profile",
+  "flip": "Flip card",
+  "save": "Save to contacts",
+  "works": "Projects",
+  "worksT": "Selected Projects",
+  "repo": "View on GitHub",
+  "aboutT": "About Me",
+  "stackT": "Tech Stack",
+  "modalTitle": "Created by Artax Dev team",
+  "n1": "Kiyan Rahmati",
+  "n2": "Sepanta Hosseini",
+  "tagline": "Engineering the Future"
+}
