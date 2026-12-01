@@ -1,0 +1,16 @@
+@media (max-width:700px){
+ .scene{width:min(92vw,360px);height:660px}
+ .front{grid-template-columns:1fr;justify-items:center;text-align:center;gap:16px;padding:60px 22px 64px;align-content:start}
+ .photo-wrap{width:150px;height:150px}
+ h1{font-size:34px}.role{font-size:14px}
+ .icons{justify-content:center}.icons a{width:42px;height:42px}
+ .gem{top:auto;bottom:62px;width:150px;opacity:.35}
+ .status{top:16px;inset-inline-end:auto}
+ .connect{inset-inline-start:0;width:100%;justify-content:center}
+ .back{grid-template-columns:1fr;gap:12px;padding:24px 20px;align-content:start}
+ .about p{margin-bottom:12px}
+ .side{border:0;padding:0;border-top:1px solid rgba(169,188,255,.22);padding-top:12px;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:10px}
+ .qr{width:96px;height:96px}.scan{display:none}.sign{width:100%;font-size:26px}
+ .grid{grid-template-columns:1fr}
+}
+@media (max-height:760px){body{overflow-y:auto}.stage{height:auto;min-height:100%;justify-content:flex-start;padding-top:56px}}
